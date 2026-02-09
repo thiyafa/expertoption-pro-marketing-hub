@@ -1,0 +1,11 @@
+
+/* Root styles to ensure clean layout */
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b0e11;
+}

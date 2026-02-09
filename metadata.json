@@ -1,0 +1,7 @@
+{
+  "name": "ExpertOption Pro Marketing Hub",
+  "description": "A high-conversion interactive marketing application for binary options, featuring a simulated trading experience and a seamless PWA installation flow.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
